@@ -220,7 +220,7 @@ export const FR = {
         `Vos actes décident de votre au-delà${NB}: jugement au Paradis ou en Enfer, retour à la vie, ou renaissance en ange, en démon ou en céleste déchu.`
       ],
       dl: ["7 k", "2 k"],
-      modsLink: "Tous les projets sur CurseForge, environ 14 k téléchargements" }] },
+      modsLink: "Tous les projets sur CurseForge, environ 15 k téléchargements" }] },
   bench: { name: "Le banc de Socrate",
     see: "Une colonne, un banc, une chouette sur le lampadaire, et une question qui ne s'en va pas.",
     ask: `Pourquoi construire une IA qui refuse de donner des réponses${NB}?`,
