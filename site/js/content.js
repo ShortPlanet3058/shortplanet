@@ -54,19 +54,19 @@ export const PLACES = [
     ask: "What if the world noticed every choice you made?",
     projects: [{ title: "The Endless Pantheon", tagline: "Become one of the Endless, and inherit everything that comes with the title.",
       body: "A Minecraft mod where players claim one of seven cosmic seats. Each comes with powers, a realm and duties, and neglecting them changes the whole server: sleep breaks, deaths stay unfinished, change stalls.",
-      meta: "Minecraft mod · Forge and Fabric · 3.5K downloads",
+      meta: "Minecraft mod · Forge and Fabric · 4K downloads",
       links: [["CurseForge", "https://www.curseforge.com/minecraft/mc-mods/the-endless-pantheon"]],
       mods: [
         // [name, kind, what it is (from the CurseForge summaries), downloads]
         ["Legends of Slugterra: SlugCraft", "Modpack", "Built around the Slugterra mod: one world stacked from the sky down to the Nether, darker and more hostile the deeper you go.", "7K"],
         ["Sandman Origin", "Origins data pack", "Play as the Sandman: walk through dreams, control sleep, shift between dream and nightmare, and change your size and sight.", "2K"],
         ["Death Origin", "Origins data pack", "Play as Death of the Endless, a peaceful guide for souls, with gentle, non-violent powers.", "500"],
-        ["MHC: Beyond", "My Hero Craft add-on", "Control how quirks are born, strengthen All For One, balance NPC encounters and earn a hero or villain reputation.", "450"],
+        ["MHC: Beyond", "My Hero Craft add-on", "Control how quirks are born, strengthen All For One, balance NPC encounters and earn a hero or villain reputation.", "600"],
         ["Everdawn: Shattered Realms", "Modpack", "A magical, dawn-lit world full of adventure and ancient mysteries.", "300"],
-        ["Mary Poppins: Beyond the Frame", "Mod", "Step into 26 of Minecraft's paintings, each a journey of its own, with a magic carpet bag to share with friends.", "60"],
-        ["Soul's Verdict: Heaven & Hell", "Mod", "What you do decides your afterlife: judgment in Heaven or Hell, a way back to life, or a new life as an angel, a demon or a fallen celestial.", "50"]
+        ["Mary Poppins: Beyond the Frame", "Mod", "Step into 26 of Minecraft's paintings, each a journey of its own, with a magic carpet bag to share with friends.", "70"],
+        ["Soul's Verdict: Heaven & Hell", "Mod", "What you do decides your afterlife: judgment in Heaven or Hell, a way back to life, or a new life as an angel, a demon or a fallen celestial.", "60"]
       ],
-      modsLink: ["All projects on CurseForge, about 14K downloads", CF] }] },
+      modsLink: ["All projects on CurseForge, about 15K downloads", CF] }] },
   { key: "bench", name: "Socrates' bench", short: "Socrates",
     see: "A column, a bench, an owl on the lamp, and a question that won't go away.",
     ask: "Why would anyone build an AI that refuses to give answers?",
